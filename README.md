@@ -18,12 +18,15 @@ I am developing hands-on technical skills through TryHackMe, Google Cybersecurit
 - Networking Fundamentals
 - Cybersecurity Fundamentals
 - Virtualization
+- Enterprise Systems: Microsoft Dynamics 365, Oracle ERP
 
 ## 🎓 Education & Certifications
 
+- Cisco Introduction to Cybersecurity — Completed (July 2025)
 - Google Foundations of Cybersecurity — Completed
 - Google Cybersecurity Professional Certificate — In Progress
 - TryHackMe Pre Security — In Progress
+- CompTIA Security+ — Planned
 
 ## 📂 Planned Portfolio Projects
 
@@ -41,6 +44,9 @@ I am developing hands-on technical skills through TryHackMe, Google Cybersecurit
 - Security Operations
 - Threat Detection
 - Incident Response
+- SIEM Tools and Security Log Analysis
+- Intrusion Detection Systems (IDS) and Packet Analysis
+- Python and SQL
 
 ## 🎯 Career Goals
 
@@ -53,21 +59,10 @@ I am developing hands-on technical skills through TryHackMe, Google Cybersecurit
 
 Bloomington, Minnesota, USA
 
+## 📫 Contact
+
+- Email: [ivan.rosas.tech@gmail.com](mailto:ivan.rosas.tech@gmail.com)
+
 ---
 
 Building my cybersecurity career one project at a time.
-
-<!--
-**ivanrosas-tech/ivanrosas-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
