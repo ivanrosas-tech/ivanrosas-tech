@@ -61,6 +61,7 @@ Bloomington, Minnesota, USA
 
 ## 📫 Contact
 
+- LinkedIn: [linkedin.com/in/ivanrosas-tech](https://www.linkedin.com/in/ivanrosas-tech)
 - Email: [ivan.rosas.tech@gmail.com](mailto:ivan.rosas.tech@gmail.com)
 - TryHackMe: [1218rosas](https://tryhackme.com/p/1218rosas)
 
