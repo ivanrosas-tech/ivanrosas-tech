@@ -28,9 +28,20 @@ I am developing hands-on technical skills through TryHackMe, Google Cybersecurit
 - TryHackMe Pre Security — In Progress
 - CompTIA Security+ — Planned
 
+## 🛡️ Featured Project: Jarvis — Home SOC Assistant
+
+A voice assistant I built on my PC that doubles as a home security monitor and Security+ study coach.
+
+- **Home SOC monitor:** detects failed Windows sign-ins, new startup programs (with digital-signature checks) and new network devices; writes incident reports with verdicts (true positive, benign, false positive)
+- **Phone alerts:** MEDIUM and HIGH incidents push to my phone with ntfy
+- **Private remote access:** dashboard reachable only through Tailscale (tailnet only, no public ports, Funnel off), verified with positive and negative access tests
+- **Least privilege:** read-only Gmail, Calendar and Kraken keys; secrets kept out of code
+- **Prompt injection testing:** confirmed Jarvis treats instructions inside emails as data, not commands
+- **Security+ coach:** voice quizzes and a "start my lab" command that boots my Kali Linux VM
+
 ## 📂 Planned Portfolio Projects
 
-- Cybersecurity Home Lab
+
 - Windows Installation and Troubleshooting
 - Custom PC Assembly
 - Network Traffic Analysis with Wireshark
